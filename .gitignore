@@ -34,3 +34,7 @@ build/
 
 
 backend-key
+.env 
+env5 
+env6 
+deployment/secret.yaml 
