@@ -38,3 +38,4 @@ backend-key
 env5 
 env6 
 deployment/secret.yaml 
+src/main/resources/application.properties 
